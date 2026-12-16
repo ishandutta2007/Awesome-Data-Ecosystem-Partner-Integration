@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Partner Connect](https://databricks.com)**  
-
-  One-click partner integration portal inside Databricks that automatically provisions service principals, SQL warehouses, and ready-to-run connections with Fivetran, dbt, Tableau, Power BI, Sigma, and Atlan.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Managed ELT data movement platform offering 500+ automated, zero-maintenance connectors syncing SaaS applications, ERPs, and databases into cloud data warehouses and lakehouses.
-
-
-
-- **[dbt Cloud (dbt Labs)](https://getdbt.com)**  
-
-  Cloud transformation control plane integrating directly with Git providers, cloud warehouses, BI semantic layers, and metadata catalogs for governed analytics engineering.
-
-
-
-- **[Hightouch](https://hightouch.com)**  
-
-  Leading Reverse ETL and Composable CDP platform syncing modeled warehouse data and audiences directly back into 200+ CRM, advertising, and operational SaaS tools.
-
-
-
-- **[Sigma Computing](https://sigmacomputing.com)**  
-
-  Cloud-native spreadsheet-interface BI platform integrating natively with Snowflake, Databricks, BigQuery, and Redshift for live warehouse exploration and write-back workflows.
-
-
-
-- **[Tableau (Salesforce)](https://tableau.com)**  
-
-  Enterprise visual analytics suite offering native connectors across cloud data warehouses, lakehouses, Salesforce Customer 360, and semantic metadata catalogs.
-
-
-
-- **[Microsoft Power BI](https://microsoft.com)**  
-
-  Enterprise BI and semantic modeling platform deeply integrated with Microsoft Fabric, Azure Synapse, Databricks, Snowflake, and hundreds of partner data connectors.
-
-
-
-- **[Atlan](https://atlan.com)**  
-
-  Active metadata platform connecting across the entire data stack (warehouses, dbt, Airflow, Fivetran, Tableau, Slack) to unify lineage, governance, and collaborative context.
-
-
-
-- **[Monte Carlo](https://montecarlodata.com)**  
-
-  End-to-end Data + AI Observability platform integrating with warehouses, lakes, orchestrators, and BI tools to correlate pipeline anomalies with downstream dashboard impact.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative SQL and Python data workspace connecting directly to cloud data warehouses, dbt semantic models, and Git repositories to publish interactive data apps.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Power BI](https://microsoft.com)** | Enterprise BI and semantic modeling platform deeply integrated with Microsoft Fabric, Azure Synapse, Databricks, Snowflake, and hundreds of partner data connectors. | **$14 / user / mo** (Power BI Pro, billed annually); **$24 / user / mo** (PPU) | **Free forever** (Personal *My Workspace* only, 1 GB model limit, 8 refreshes/day; cannot share content outside Fabric F64+ capacity) | **~$3.2T market cap** ($331.83B FY26 revenue) |
+| **[Tableau (Salesforce)](https://tableau.com)** | Enterprise visual analytics suite offering native connectors across cloud data warehouses, lakehouses, Salesforce Customer 360, and semantic metadata catalogs. | **$15 / user / mo** (Viewer); **$42 / user / mo** (Explorer); **$75 / user / mo** (Creator, billed annually) | **14-day free trial** (Tableau Cloud; no permanent free tier) | **~$250B+ market cap** ($41.5B FY26 revenue) |
+| **[Databricks Partner Connect](https://databricks.com)** | One-click partner integration portal inside Databricks that automatically provisions service principals, SQL warehouses, and ready-to-run connections with Fivetran, dbt, Tableau, Power BI, Sigma, and Atlan. | **~$0.15 / DBU** (Data Engineering) / **~$0.22 / DBU** (Data Warehousing) pay-as-you-go | **14-day free trial** (free platform credits/DBUs) + **Community Edition** (free forever, single-node for learners) | **$190B valuation** ($7B+ revenue run-rate) |
+| **[Fivetran](https://fivetran.com)** | Managed ELT data movement platform offering 500+ automated, zero-maintenance connectors syncing SaaS applications, ERPs, and databases into cloud data warehouses and lakehouses. | **~$5 / connection** base + **~$500 per 1M MAR** (Standard tier) | **Free forever** up to **500,000 MAR** (connections), **3,500 MAR** (activations), and **5,000 MMR** (transformations) | **$5.6B–$5.87B valuation** (merged with dbt Labs) |
+| **[dbt Cloud (dbt Labs)](https://getdbt.com)** | Cloud transformation control plane integrating directly with Git providers, cloud warehouses, BI semantic layers, and metadata catalogs for governed analytics engineering. | **$100 / developer seat / mo** (Starter tier, up to 5 seats) | **Developer Plan (Free forever):** 1 developer seat, 1 project, up to **3,000 successful model builds / mo** | **$4.2B valuation** ($100M+ ARR; merged with Fivetran) |
+| **[Sigma Computing](https://sigmacomputing.com)** | Cloud-native spreadsheet-interface BI platform integrating natively with Snowflake, Databricks, BigQuery, and Redshift for live warehouse exploration and write-back workflows. | **Sales-quoted** (tiered per-user licenses: View, Act, Analyze, Build + usage credits) | **14-day free trial** (no credit card required; no permanent free tier) | **$3.0B valuation** ($200M ARR) |
+| **[Hightouch](https://hightouch.com)** | Leading Reverse ETL and Composable CDP platform syncing modeled warehouse data and audiences directly back into 200+ CRM, advertising, and operational SaaS tools. | **Self-serve / Sales-quoted** (scales past 10 active syncs & volume-based tiers) | **Free forever (Basic):** Unlimited destinations & seats, up to **2 active syncs** on hourly frequency | **$2.75B valuation** ($100M+ ARR) |
+| **[Monte Carlo](https://montecarlodata.com)** | End-to-end Data + AI Observability platform integrating with warehouses, lakes, orchestrators, and BI tools to correlate pipeline anomalies with downstream dashboard impact. | **~$50,000 / yr** (AWS Marketplace entry enterprise tier: up to 10 users & 1,000 monitors) | **No free tier or self-serve trial** (sales-assisted PoC / guided demo only) | **$1.6B valuation** ($80M+ est. revenue) |
+| **[Hex](https://hex.tech)** | Collaborative SQL and Python data workspace connecting directly to cloud data warehouses, dbt semantic models, and Git repositories to publish interactive data apps. | **$36 / editor / mo** (Professional tier); **$75 / editor / mo** (Team tier) | **Community Plan (Free forever):** Solo use, basic SQL/Python, small compute, limited AI trials & published apps | **$1.2B valuation** |
+| **[Atlan](https://atlan.com)** | Active metadata platform connecting across the entire data stack (warehouses, dbt, Airflow, Fivetran, Tableau, Slack) to unify lineage, governance, and collaborative context. | **~$100,000–$120,000 / yr** (enterprise marketplace baseline; ~$15,000–$32,000 / yr SMB) | **No free tier or self-serve trial** (sales-led PoC / guided evaluation only) | **$750M valuation** ($10M+ ARR) |
 
 
 
