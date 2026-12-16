@@ -1,46 +1,50 @@
-# Awesome-Data-Ecosystem-Partner-Integration
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Data Ecosystem Partner Integration Banner" width="100%" />
+</p>
 
-## Top Data Ecosystem Partner Integration
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Data Ecosystem Partner Integration
 
+## 🔗 Top Data Ecosystem Partner Integration Tools & Modern Data Stack
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Modern Data Stack Connectors, ELT Ingestion, Reverse ETL Activation, Transformation Orchestration, Semantic BI Bridges & Open Metadata Interoperability*  
+**Curated List of SaaS Platforms & Open-Source GitHub Projects for Data Integration, ELT, Reverse ETL, Transformation Orchestration, Semantic BI, and Open Metadata Interoperability**
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Ecosystem Partner Integration** and **Modern Data Stack (MDS)** architectures. These tools unify cloud data warehouses and lakehouses with automated ELT ingestion connectors, SQL/Python transformation pipelines, Reverse ETL operational syncs, BI & notebook workspaces, and active metadata catalogs without brittle glue code.
 
+**Featured Leaders:** Databricks Partner Connect, Fivetran, dbt Cloud, Sigma Computing, Tableau, Microsoft Power BI, Atlan, Monte Carlo, Hex, and Hightouch.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Data Ecosystem Partner Integration**. These tools unify the Modern Data Stack—connecting cloud warehouses and lakehouses seamlessly with automated ELT ingestion connectors, SQL/Python transformation pipelines, Reverse ETL operational syncs, BI & notebook workspaces, and active metadata catalogs without brittle glue code.
+**Open-Source Emphasis:** Expanded coverage of active open-source projects for ELT & CDC data integration (`Airbyte`, `Debezium`, `Apache SeaTunnel`, `dlt`, `Meltano`, `Sling`), SQL transformation & semantic layers (`Cube Core`, `dbt Core`, `SQLMesh`), Reverse ETL & event routing (`RudderStack`), workflow orchestration (`Apache Airflow`, `Prefect`, `Kestra`, `Dagster`, `Apache DolphinScheduler`, `Mage AI`), and open BI, notebooks & metadata hubs (`Apache Superset`, `Metabase`, `JupyterLab`, `OpenMetadata`, `DataHub`) — ideal for data architects and platform engineers building composable, zero-lock-in data ecosystems.
 
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
+---
 
-**Examples** include Databricks Partner Connect, Fivetran, dbt Cloud, Sigma Computing, Tableau, Microsoft Power BI, Atlan, Monte Carlo, Hex, and Hightouch (the category leaders). 
+## 📑 Table of Contents
 
+- [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for open-source ELT & CDC data integration (`Airbyte`, `Meltano`, `dlt`, `Debezium`, `Apache SeaTunnel`), SQL transformation & semantic layers (`dbt Core`, `SQLMesh`, `Cube Core`), Reverse ETL & event routing (`RudderStack`, `Multiwoven`), workflow orchestration (`Apache Airflow`, `Dagster`, `Prefect`, `Kestra`), and open BI, notebooks & metadata hubs (`Apache Superset`, `Metabase`, `JupyterLab`, `DataHub`, `OpenMetadata`) — ideal for data architects and platform engineers building composable, zero-lock-in data ecosystems.
+## 📈 Sector Overview & Market Dynamics
 
+The global **Data Integration and Modern Data Stack** market is estimated at **$13.1 billion to $21 billion** in 2025–2026 (growing at a **9.1%–12.3% CAGR**), propelled by enterprise demand to feed real-time operational data into AI and Generative AI workflows. While the underlying vendor ecosystem remains **moderately fragmented** with hundreds of specialized point solutions, **market power is increasingly consolidating** around major cloud data platforms and lakehouse hyperscalers (such as Databricks, Snowflake, and Microsoft Fabric) that act as gravitational centers for the modern stack.
 
+---
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,134 +59,102 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Hex](https://hex.tech)** | Collaborative SQL and Python data workspace connecting directly to cloud data warehouses, dbt semantic models, and Git repositories to publish interactive data apps. | **$36 / editor / mo** (Professional tier); **$75 / editor / mo** (Team tier) | **Community Plan (Free forever):** Solo use, basic SQL/Python, small compute, limited AI trials & published apps | **$1.2B valuation** |
 | **[Atlan](https://atlan.com)** | Active metadata platform connecting across the entire data stack (warehouses, dbt, Airflow, Fivetran, Tableau, Slack) to unify lineage, governance, and collaborative context. | **~$100,000–$120,000 / yr** (enterprise marketplace baseline; ~$15,000–$32,000 / yr SMB) | **No free tier or self-serve trial** (sales-led PoC / guided evaluation only) | **$750M valuation** ($10M+ ARR) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*(Sorted by GitHub star count descending)*
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise-ready open-source BI and data visualization platform connecting natively to dozens of SQL warehouses, lakehouses, and semantic layers.
 
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Fast, user-friendly open-source BI and self-service analytics platform for querying databases and sharing interactive dashboards.
 
-- **[Airbyte](https://github.com)**  
+- **[Apache Airflow](https://github.com/apache/airflow)** [![GitHub stars](https://img.shields.io/github/stars/apache/airflow?style=social&color=white)](https://github.com/apache/airflow/stargazers)  
+  Industry-standard open-source workflow orchestrator featuring hundreds of provider integrations (`airbyte`, `dbt`, `spark`, `snowflake`, `databricks`).
 
-  Leading open-source data integration platform featuring 350+ ELT connectors, Change Data Capture (CDC), and a low-code Connector Development Kit (CDK) for syncing any source to warehouses and vector stores.
+- **[Kestra](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+  Modern declarative workflow orchestrator with hundreds of plug-and-play plugins across cloud storage, warehouses, dbt, Airbyte, and notification tools.
 
+- **[Prefect](https://github.com/PrefectHQ/prefect)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/prefect?style=social&color=white)](https://github.com/PrefectHQ/prefect/stargazers)  
+  Python-native workflow orchestration platform for building, observing, and reacting to resilient data pipelines.
 
+- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+  Leading open-source data integration platform featuring 350+ ELT connectors, Change Data Capture (CDC), and a low-code Connector Development Kit (CDK).
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com)**  
+- **[Cube (Cube Core)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+  Open-source universal semantic layer and metrics API bridging cloud data warehouses with BI tools, notebooks, and embedded applications via SQL, REST, and GraphQL.
 
-  The foundational open-source analytics engineering CLI connecting seamlessly with cloud warehouses, BI tools, and metadata catalogs via standardized SQL models and manifest artifacts.
+- **[Dagster](https://github.com/dagster-io/dagster)** [![GitHub stars](https://img.shields.io/github/stars/dagster-io/dagster?style=social&color=white)](https://github.com/dagster-io/dagster/stargazers)  
+  Asset-centric open-source data orchestrator with native integrations for dbt, Airbyte, dlt, Snowflake, and Databricks.
 
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified open-source metadata platform for data discovery, end-to-end lineage, data quality, and governance across the Modern Data Stack.
 
+- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+  Interactive open-source computational notebook environment connecting directly to SQL warehouses, DuckDB, and Spark clusters.
 
-- **[Meltano](https://github.com)**  
+- **[Apache DolphinScheduler](https://github.com/apache/dolphinscheduler)** [![GitHub stars](https://img.shields.io/github/stars/apache/dolphinscheduler?style=social&color=white)](https://github.com/apache/dolphinscheduler/stargazers)  
+  Distributed and extensible open-source workflow scheduler with visual DAG authoring and broad big-data ecosystem connectors.
 
-  GitOps-native open-source ELT and data pipeline hub orchestrating Singer taps/targets, dbt transformations, and Great Expectations tests in modular, version-controlled workflows.
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  Foundational open-source analytics engineering CLI connecting seamlessly with cloud warehouses, BI tools, and metadata catalogs via standardized SQL models.
 
+- **[Debezium](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+  Distributed open-source Change Data Capture (CDC) platform streaming real-time row-level changes from PostgreSQL, MySQL, MongoDB, Oracle, and SQL Server.
 
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Extensible open-source active metadata platform integrating across ingestion, transformation, orchestration, and BI tools for cross-platform lineage.
 
-- **[dlt (data load tool)](https://github.com)**  
+- **[Apache SeaTunnel](https://github.com/apache/seatunnel)** [![GitHub stars](https://img.shields.io/github/stars/apache/seatunnel?style=social&color=white)](https://github.com/apache/seatunnel/stargazers)  
+  High-performance, distributed open-source data integration engine supporting batch and streaming synchronization across 100+ databases and lakehouse formats.
 
-  Pythonic open-source data ingestion library embedding directly into Python scripts, Airflow, or Dagster with automatic schema evolution and warehouse normalization.
+- **[Mage AI](https://github.com/mage-ai/mage-ai)** [![GitHub stars](https://img.shields.io/github/stars/mage-ai/mage-ai?style=social&color=white)](https://github.com/mage-ai/mage-ai/stargazers)  
+  Modern open-source hybrid data pipeline tool combining notebook-style interactive development with production orchestration.
 
+- **[dlt (data load tool)](https://github.com/dlt-hub/dlt)** [![GitHub stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+  Pythonic open-source data ingestion library embedding directly into Python scripts, Airflow, or Dagster with automatic schema evolution.
 
-
-- **[Debezium](https://github.com)**  
-
-  Distributed open-source Change Data Capture (CDC) platform streaming real-time row-level changes from PostgreSQL, MySQL, MongoDB, Oracle, and SQL Server into Kafka and lakehouses.
-
-
-
-- **[Apache Airflow](https://github.com)** & **[Dagster](https://github.com)**  
-
-  Industry-standard open-source data orchestrators featuring hundreds of provider integrations (`airbyte`, `dbt`, `spark`, `snowflake`, `databricks`) and asset-centric lineage.
-
-
-
-- **[Multiwoven](https://github.com)**  
-
-  Open-source Reverse ETL and AI-activation platform (open-source Hightouch/Census alternative) syncing warehouse data and embeddings directly into CRMs, marketing tools, and vector DBs.
-
-
-
-- **[RudderStack (`rudder-server`)](https://github.com)**  
-
+- **[RudderStack (`rudder-server`)](https://github.com/rudderlabs/rudder-server)** [![GitHub stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
   Open-source, warehouse-first Customer Data Platform collecting behavioral events and routing unified customer profiles across 200+ cloud destinations.
 
+- **[SQLMesh](https://github.com/TobikoData/sqlmesh)** [![GitHub stars](https://img.shields.io/github/stars/TobikoData/sqlmesh?style=social&color=white)](https://github.com/TobikoData/sqlmesh/stargazers)  
+  Modern open-source data transformation framework featuring multi-dialect SQL transpilation, Virtual Data Environments, and column-level lineage.
 
+- **[Meltano](https://github.com/meltano/meltano)** [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
+  GitOps-native open-source ELT and data pipeline hub orchestrating Singer taps/targets, dbt transformations, and Great Expectations tests.
 
-- **[Apache Superset](https://github.com)** & **[Metabase](https://github.com)**  
+- **[Sling (`sling-cli`)](https://github.com/slingdata-io/sling-cli)** [![GitHub stars](https://img.shields.io/github/stars/slingdata-io/sling-cli?style=social&color=white)](https://github.com/slingdata-io/sling-cli/stargazers)  
+  Lightweight open-source data movement CLI for fast, declarative ELT replication between databases, cloud storage, and warehouses.
 
-  Enterprise-ready open-source BI and self-service analytics platforms connecting natively to dozens of SQL warehouses, lakehouses, and semantic layers.
+---
 
-
-
-- **[DataHub](https://github.com)** & **[OpenMetadata](https://github.com)**  
-
-  Open-source active metadata platforms integrating across ingestion, transformation, orchestration, and BI tools to provide end-to-end cross-platform lineage and governance.
-
-
-
-- **[Cube (Cube Core)](https://github.com)**  
-
-  Open-source universal semantic layer and metrics API bridging cloud data warehouses with BI tools, notebooks, and embedded frontend applications via SQL, REST, and GraphQL.
-
-
-
-- **[SQLMesh](https://github.com)**  
-
-  Modern open-source data transformation framework featuring multi-dialect SQL transpilation, Virtual Data Environments, and automated column-level lineage across partner warehouses.
-
-
-
-- **[Kestra](https://github.com)** & **[Prefect](https://github.com)**  
-
-  Modern declarative and Python-native workflow orchestrators boasting hundreds of plug-and-play plugins across cloud storage, warehouses, dbt, Airbyte, and notification tools.
-
-
-
-- **[Apache SeaTunnel](https://github.com)**  
-
-  High-performance, distributed open-source data integration engine supporting batch and streaming synchronization across 100+ databases, message queues, and lakehouse formats.
-
-
-
-- **[JupyterLab](https://github.com)** & **[marimo](https://github.com)**  
-
-  Interactive open-source computational notebooks connecting directly to SQL warehouses, DuckDB, and Spark clusters for collaborative exploration and data app publishing.
-
-
-
-- **[OpenLineage](https://github.com)** & **[Marquez](https://github.com)**  
-
-  Open interoperability standard and metadata server capturing standardized lineage events across Airflow, Dagster, Spark, dbt, and Flink automatically.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Apache Iceberg](https://github.com)** and **[Delta Sharing](https://github.com)** for open table and cross-platform data sharing interoperability across engines.
-
-- **[Great Expectations](https://github.com)** and **[Elementary](https://github.com)** for automated data quality checks integrated into dbt and orchestrator pipelines.
-
-- **[n8n](https://github.com)** for low-code webhook and API glue connecting operational SaaS tools with data warehouse alerts and Reverse ETL triggers.
-
-- **[DuckDB](https://github.com)** and **[Trino](https://github.com)** for federated SQL querying across disparate partner data sources without data movement.
-
-- Many community **Terraform Providers** for codifying partner connections, service principals, and RBAC grants across cloud warehouses and SaaS tools.
-
-
-
-**Frameworks for building custom systems**: Combine **Airbyte / dlt + Debezium** (ELT & CDC ingestion), **dbt Core / SQLMesh** (transformations), **Dagster / Airflow** (orchestration), **Multiwoven / RudderStack** (Reverse ETL activation), **Apache Superset / Metabase** (BI), and **DataHub / OpenMetadata** (unified ecosystem catalog) for a sovereign, modular Data Ecosystem stack.
-
-
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Open a Pull Request!
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-Ecosystem-Partner-Integration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-Ecosystem-Partner-Integration&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Data Ecosystem Partner Integration**! If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to customize your own stack
+- 📢 **Sharing** it with your data engineering and analytics teams
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## ⚠️ Disclaimer
+
+This list is for informational purposes only. Pricing, free tier limits, valuations, and project statuses are subject to change; always verify details on each vendor's or project's official website.
